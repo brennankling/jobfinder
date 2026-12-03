@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T09:07:31+00:00",
+ "generated_at": "2026-12-03T13:34:02+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -12,16 +12,16 @@
    "fetched": 9,
    "matched": 3,
    "error": null,
-   "seconds": 1.5
+   "seconds": 1.4
   },
   {
    "name": "AMD",
    "platform": "jibe",
    "status": "ok",
-   "fetched": 21,
+   "fetched": 19,
    "matched": 0,
    "error": null,
-   "seconds": 0.9
+   "seconds": 0.6
   },
   {
    "name": "Analog Devices",
@@ -30,13 +30,13 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.1
   },
   {
    "name": "Astera Labs",
    "platform": "auto",
    "status": "ok",
-   "fetched": 178,
+   "fetched": 179,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/asteralabs",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 0.6
+   "seconds": 3.4
   },
   {
    "name": "Broadcom",
@@ -67,7 +67,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.1
   },
   {
    "name": "Cerebras",
@@ -76,7 +76,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=true",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "Cerebras (early talent)",
@@ -85,7 +85,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/earlytalentcerebras/jobs?content=true",
-   "seconds": 0.1
+   "seconds": 0.0
   },
   {
    "name": "d-Matrix",
@@ -95,7 +95,7 @@
    "matched": 0,
    "error": null,
    "resolved": "ashby/d-matrix",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Etched",
@@ -105,7 +105,7 @@
    "matched": 2,
    "error": null,
    "resolved": "ashby/etched",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Groq",
@@ -114,7 +114,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/groq, ashby/groq, lever/groq, greenhouse/groqinc, ashby/groqinc, lever/groqinc)",
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "name": "Intel",
@@ -123,17 +123,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.1
   },
   {
    "name": "Lightmatter",
    "platform": "auto",
    "status": "ok",
-   "fetched": 89,
+   "fetched": 84,
    "matched": 3,
    "error": null,
    "resolved": "greenhouse/lightmatter",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Marvell",
@@ -170,7 +170,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.1
   },
   {
    "name": "NVIDIA",
@@ -179,7 +179,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.1
   },
   {
    "name": "Positron",
@@ -197,7 +197,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.1
   },
   {
    "name": "SambaNova",
@@ -207,7 +207,7 @@
    "matched": 4,
    "error": null,
    "resolved": "greenhouse/sambanovasystems",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Samsung Semiconductor",
@@ -225,17 +225,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/sifive, ashby/sifive, lever/sifive)",
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "name": "Tenstorrent",
    "platform": "auto",
    "status": "ok",
-   "fetched": 144,
+   "fetched": 138,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/tenstorrent",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Tenstorrent (university)",
@@ -253,7 +253,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/untether, ashby/untether, lever/untether, greenhouse/untetherai, ashby/untetherai, lever/untetherai)",
-   "seconds": 1.5
+   "seconds": 0.5
   }
  ],
  "manual": [
@@ -498,7 +498,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -535,7 +535,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -685,7 +685,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -713,7 +713,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -750,7 +750,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -813,7 +813,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -929,7 +929,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1054,7 +1054,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1082,7 +1082,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1115,7 +1115,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1174,7 +1174,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1232,7 +1232,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1292,7 +1292,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1323,7 +1323,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1408,7 +1408,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -1856,7 +1856,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "closed": null
   },
   {
@@ -2563,35 +2563,6 @@
    "closed": "2026-11-05"
   },
   {
-   "key": "ashby:Etched:bd8c5768-7efa-4a18-9e56-485ccaf4ec77",
-   "source": "Etched",
-   "platform": "ashby",
-   "title": "PD Intern",
-   "url": "https://jobs.ashbyhq.com/etched/bd8c5768-7efa-4a18-9e56-485ccaf4ec77",
-   "location": "San Jose",
-   "posted": "2026-05-19",
-   "employment_type": "Intern",
-   "score": 11,
-   "reasons": [
-    "desc: SystemVerilog +3",
-    "desc: RTL +3",
-    "desc: UVM +3",
-    "desc: formal verification +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "PhD"
-   ],
-   "season": "Spring 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-01",
-   "closed": "2026-11-02"
-  },
-  {
    "key": "workday:Intel:JR0287539",
    "source": "Intel",
    "platform": "workday",
@@ -2726,33 +2697,6 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-10",
    "closed": "2026-11-11"
-  },
-  {
-   "key": "workday:Marvell:2604559",
-   "source": "Marvell",
-   "platform": "workday",
-   "title": "Physical Design Intern",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/VN---Da-Nang/Physical-Design-Intern_2604559",
-   "location": "VN - Da Nang",
-   "posted": "2026-10-08",
-   "employment_type": "Full time",
-   "score": 9,
-   "reasons": [
-    "title: Physical Design +6",
-    "desc: Synthesis +1",
-    "desc: timing closure +1",
-    "desc: Static timing +1"
-   ],
-   "categories": [
-    "Physical design"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-01",
-   "closed": "2026-11-02"
   },
   {
    "key": "workday:Micron:JR113469",
