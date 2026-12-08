@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-06T19:22:25+00:00",
+ "generated_at": "2026-12-08T00:35:12+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -12,16 +12,16 @@
    "fetched": 9,
    "matched": 3,
    "error": null,
-   "seconds": 1.3
+   "seconds": 2.0
   },
   {
    "name": "AMD",
    "platform": "jibe",
    "status": "ok",
-   "fetched": 19,
+   "fetched": 13,
    "matched": 0,
    "error": null,
-   "seconds": 0.9
+   "seconds": 0.7
   },
   {
    "name": "Analog Devices",
@@ -30,13 +30,13 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.3
   },
   {
    "name": "Astera Labs",
    "platform": "auto",
    "status": "ok",
-   "fetched": 183,
+   "fetched": 181,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/asteralabs",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 2.4
+   "seconds": 0.7
   },
   {
    "name": "Broadcom",
@@ -58,7 +58,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.9
+   "seconds": 9.2
   },
   {
    "name": "Cadence",
@@ -67,7 +67,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.4
+   "seconds": 9.2
   },
   {
    "name": "Cerebras",
@@ -76,7 +76,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=true",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Cerebras (early talent)",
@@ -91,11 +91,11 @@
    "name": "d-Matrix",
    "platform": "auto",
    "status": "ok",
-   "fetched": 42,
+   "fetched": 40,
    "matched": 0,
    "error": null,
    "resolved": "ashby/d-matrix",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Etched",
@@ -114,7 +114,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/groq, ashby/groq, lever/groq, greenhouse/groqinc, ashby/groqinc, lever/groqinc)",
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "name": "Intel",
@@ -133,7 +133,7 @@
    "matched": 3,
    "error": null,
    "resolved": "greenhouse/lightmatter",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Marvell",
@@ -142,17 +142,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.2
   },
   {
    "name": "MatX",
    "platform": "auto",
    "status": "ok",
-   "fetched": 38,
+   "fetched": 43,
    "matched": 0,
    "error": null,
    "resolved": "ashby/matx",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Micron",
@@ -161,7 +161,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.2
   },
   {
    "name": "Northrop Grumman",
@@ -179,7 +179,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.5
+   "seconds": 9.4
   },
   {
    "name": "Positron",
@@ -188,7 +188,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/positron, ashby/positron, lever/positron, greenhouse/positronai, ashby/positronai, lever/positronai)",
-   "seconds": 3.2
+   "seconds": 1.0
   },
   {
    "name": "RTX",
@@ -197,13 +197,13 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.4
+   "seconds": 9.3
   },
   {
    "name": "SambaNova",
    "platform": "auto",
    "status": "ok",
-   "fetched": 96,
+   "fetched": 100,
    "matched": 4,
    "error": null,
    "resolved": "greenhouse/sambanovasystems",
@@ -216,7 +216,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 11.2
+   "seconds": 10.2
   },
   {
    "name": "SiFive",
@@ -225,17 +225,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/sifive, ashby/sifive, lever/sifive)",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "name": "Tenstorrent",
    "platform": "auto",
    "status": "ok",
-   "fetched": 140,
+   "fetched": 144,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/tenstorrent",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Tenstorrent (university)",
@@ -244,7 +244,7 @@
    "fetched": 12,
    "matched": 4,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Untether AI",
@@ -253,7 +253,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/untether, ashby/untether, lever/untether, greenhouse/untetherai, ashby/untetherai, lever/untetherai)",
-   "seconds": 2.7
+   "seconds": 0.7
   }
  ],
  "manual": [
@@ -498,7 +498,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -535,7 +535,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -685,7 +685,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -713,7 +713,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -750,7 +750,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -813,7 +813,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -929,7 +929,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1054,7 +1054,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1082,7 +1082,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1115,7 +1115,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1174,7 +1174,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1232,7 +1232,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1292,7 +1292,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1323,7 +1323,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1408,7 +1408,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -1856,7 +1856,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-06",
+   "last_seen": "2026-12-08",
    "closed": null
   },
   {
@@ -2534,34 +2534,6 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-10",
    "closed": "2026-11-11"
-  },
-  {
-   "key": "workday:Intel:JR0287539",
-   "source": "Intel",
-   "platform": "workday",
-   "title": "GPU & AI Accelerator Hardware Design Undergraduate Intern",
-   "url": "https://intel.wd1.myworkdayjobs.com/External/job/Canada-Toronto/GPU---AI-Accelerator-Hardware-Design-Undergraduate-Intern_JR0287539",
-   "location": "Canada, Toronto",
-   "posted": "2026-11-02",
-   "employment_type": "Full time",
-   "score": 10,
-   "reasons": [
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "title: Accelerator +2",
-    "desc: FPGA +1"
-   ],
-   "categories": [
-    "Design",
-    "FPGA"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-06",
-   "closed": "2026-11-07"
   },
   {
    "key": "jibe:AMD:90894",
