@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T22:27:40+00:00",
+ "generated_at": "2026-12-10T01:34:08+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -12,16 +12,16 @@
    "fetched": 9,
    "matched": 3,
    "error": null,
-   "seconds": 1.7
+   "seconds": 1.6
   },
   {
    "name": "AMD",
    "platform": "jibe",
    "status": "ok",
-   "fetched": 13,
+   "fetched": 12,
    "matched": 0,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.9
   },
   {
    "name": "Analog Devices",
@@ -30,13 +30,13 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.2
   },
   {
    "name": "Astera Labs",
    "platform": "auto",
    "status": "ok",
-   "fetched": 184,
+   "fetched": 177,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/asteralabs",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 0.9
+   "seconds": 1.1
   },
   {
    "name": "Broadcom",
@@ -76,7 +76,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=true",
-   "seconds": 0.4
+   "seconds": 0.1
   },
   {
    "name": "Cerebras (early talent)",
@@ -85,23 +85,23 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/earlytalentcerebras/jobs?content=true",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "d-Matrix",
    "platform": "auto",
    "status": "ok",
-   "fetched": 39,
+   "fetched": 43,
    "matched": 0,
    "error": null,
    "resolved": "ashby/d-matrix",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Etched",
    "platform": "auto",
    "status": "ok",
-   "fetched": 119,
+   "fetched": 118,
    "matched": 2,
    "error": null,
    "resolved": "ashby/etched",
@@ -114,7 +114,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/groq, ashby/groq, lever/groq, greenhouse/groqinc, ashby/groqinc, lever/groqinc)",
-   "seconds": 0.9
+   "seconds": 0.6
   },
   {
    "name": "Intel",
@@ -129,11 +129,11 @@
    "name": "Lightmatter",
    "platform": "auto",
    "status": "ok",
-   "fetched": 83,
+   "fetched": 86,
    "matched": 3,
    "error": null,
    "resolved": "greenhouse/lightmatter",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Marvell",
@@ -148,11 +148,11 @@
    "name": "MatX",
    "platform": "auto",
    "status": "ok",
-   "fetched": 43,
+   "fetched": 52,
    "matched": 0,
    "error": null,
    "resolved": "ashby/matx",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "name": "Micron",
@@ -161,7 +161,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 13.8
+   "seconds": 9.2
   },
   {
    "name": "Northrop Grumman",
@@ -179,7 +179,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.3
   },
   {
    "name": "Positron",
@@ -188,7 +188,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/positron, ashby/positron, lever/positron, greenhouse/positronai, ashby/positronai, lever/positronai)",
-   "seconds": 1.1
+   "seconds": 2.5
   },
   {
    "name": "RTX",
@@ -197,7 +197,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.1
+   "seconds": 9.2
   },
   {
    "name": "SambaNova",
@@ -216,7 +216,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 10.1
+   "seconds": 10.9
   },
   {
    "name": "SiFive",
@@ -225,17 +225,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/sifive, ashby/sifive, lever/sifive)",
-   "seconds": 0.5
+   "seconds": 0.4
   },
   {
    "name": "Tenstorrent",
    "platform": "auto",
    "status": "ok",
-   "fetched": 143,
+   "fetched": 144,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/tenstorrent",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Tenstorrent (university)",
@@ -253,7 +253,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/untether, ashby/untether, lever/untether, greenhouse/untetherai, ashby/untetherai, lever/untetherai)",
-   "seconds": 0.7
+   "seconds": 0.6
   }
  ],
  "manual": [
@@ -498,7 +498,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -535,7 +535,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -685,7 +685,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -713,7 +713,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -750,7 +750,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -813,7 +813,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -929,7 +929,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1054,7 +1054,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1082,7 +1082,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1115,7 +1115,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1174,7 +1174,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1232,7 +1232,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1292,7 +1292,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1323,7 +1323,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1408,7 +1408,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -1856,7 +1856,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-08",
+   "last_seen": "2026-12-10",
    "closed": null
   },
   {
@@ -2222,35 +2222,6 @@
    "closed": "2026-11-11"
   },
   {
-   "key": "workday:Marvell:2604466",
-   "source": "Marvell",
-   "platform": "workday",
-   "title": "Design Verification Intern",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/VN---Da-Nang/Design-Verification-Intern_2604466",
-   "location": "VN - Da Nang",
-   "posted": "2026-10-08",
-   "employment_type": "Full time",
-   "score": 21,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "desc: Verilog +3",
-    "desc: SystemVerilog +3",
-    "desc: UVM +3"
-   ],
-   "categories": [
-    "Verification"
-   ],
-   "degree": [
-    "MS",
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-08",
-   "closed": "2026-11-09"
-  },
-  {
    "key": "jibe:AMD:90367",
    "source": "AMD",
    "platform": "jibe",
@@ -2443,37 +2414,6 @@
    "first_seen": "2026-10-19",
    "last_seen": "2026-11-10",
    "closed": "2026-11-11"
-  },
-  {
-   "key": "workday:Micron:JR112163",
-   "source": "Micron",
-   "platform": "workday",
-   "title": "Intern - ASIC Digital Design",
-   "url": "https://micron.wd1.myworkdayjobs.com/External/job/Minneapolis-MN/Intern---ASIC-Digital-Design_JR112163",
-   "location": "Minneapolis, MN",
-   "posted": "2026-10-29",
-   "employment_type": "Full time",
-   "score": 16,
-   "reasons": [
-    "title: ASIC +6",
-    "title: Digital Design +7",
-    "title: Digital +1",
-    "desc: Synthesis +1",
-    "desc: formal verification +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design"
-   ],
-   "degree": [
-    "PhD",
-    "MS",
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-20",
-   "last_seen": "2026-11-08",
-   "closed": "2026-11-09"
   },
   {
    "key": "workday:Marvell:2604518",
