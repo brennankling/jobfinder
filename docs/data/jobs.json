@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T01:34:08+00:00",
+ "generated_at": "2026-12-11T04:29:39+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -9,19 +9,19 @@
    "name": "Amazon / Annapurna Labs",
    "platform": "amazon",
    "status": "ok",
-   "fetched": 9,
-   "matched": 3,
+   "fetched": 10,
+   "matched": 4,
    "error": null,
-   "seconds": 1.6
+   "seconds": 2.0
   },
   {
    "name": "AMD",
    "platform": "jibe",
    "status": "ok",
-   "fetched": 12,
+   "fetched": 14,
    "matched": 0,
    "error": null,
-   "seconds": 0.9
+   "seconds": 0.8
   },
   {
    "name": "Analog Devices",
@@ -30,17 +30,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.3
   },
   {
    "name": "Astera Labs",
    "platform": "auto",
    "status": "ok",
-   "fetched": 177,
+   "fetched": 179,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/asteralabs",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Ayar Labs",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 1.1
+   "seconds": 0.7
   },
   {
    "name": "Broadcom",
@@ -67,7 +67,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 19.4
   },
   {
    "name": "Cerebras",
@@ -76,7 +76,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=true",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Cerebras (early talent)",
@@ -91,21 +91,21 @@
    "name": "d-Matrix",
    "platform": "auto",
    "status": "ok",
-   "fetched": 43,
+   "fetched": 40,
    "matched": 0,
    "error": null,
    "resolved": "ashby/d-matrix",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Etched",
    "platform": "auto",
    "status": "ok",
-   "fetched": 118,
-   "matched": 2,
+   "fetched": 122,
+   "matched": 3,
    "error": null,
    "resolved": "ashby/etched",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Groq",
@@ -114,7 +114,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/groq, ashby/groq, lever/groq, greenhouse/groqinc, ashby/groqinc, lever/groqinc)",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "name": "Intel",
@@ -123,7 +123,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.3
   },
   {
    "name": "Lightmatter",
@@ -142,7 +142,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.3
   },
   {
    "name": "MatX",
@@ -152,7 +152,7 @@
    "matched": 0,
    "error": null,
    "resolved": "ashby/matx",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Micron",
@@ -161,7 +161,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.3
   },
   {
    "name": "Northrop Grumman",
@@ -170,7 +170,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 19.0
   },
   {
    "name": "NVIDIA",
@@ -179,7 +179,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 17.5
   },
   {
    "name": "Positron",
@@ -188,7 +188,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/positron, ashby/positron, lever/positron, greenhouse/positronai, ashby/positronai, lever/positronai)",
-   "seconds": 2.5
+   "seconds": 0.6
   },
   {
    "name": "RTX",
@@ -203,11 +203,11 @@
    "name": "SambaNova",
    "platform": "auto",
    "status": "ok",
-   "fetched": 100,
+   "fetched": 98,
    "matched": 4,
    "error": null,
    "resolved": "greenhouse/sambanovasystems",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Samsung Semiconductor",
@@ -216,7 +216,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 10.9
+   "seconds": 10.6
   },
   {
    "name": "SiFive",
@@ -225,13 +225,13 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/sifive, ashby/sifive, lever/sifive)",
-   "seconds": 0.4
+   "seconds": 0.5
   },
   {
    "name": "Tenstorrent",
    "platform": "auto",
    "status": "ok",
-   "fetched": 144,
+   "fetched": 142,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/tenstorrent",
@@ -244,7 +244,7 @@
    "fetched": 12,
    "matched": 4,
    "error": null,
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Untether AI",
@@ -253,7 +253,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/untether, ashby/untether, lever/untether, greenhouse/untetherai, ashby/untetherai, lever/untetherai)",
-   "seconds": 0.6
+   "seconds": 0.8
   }
  ],
  "manual": [
@@ -498,7 +498,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -535,7 +535,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -661,34 +661,6 @@
    "closed": null
   },
   {
-   "key": "greenhouse:Lightmatter:5474684008",
-   "source": "Lightmatter",
-   "platform": "greenhouse",
-   "title": "Design Verification, Intern Summer 2027",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
-   "location": "Mountain View, CA",
-   "posted": "2026-11-24",
-   "employment_type": "",
-   "score": 22,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "desc: SystemVerilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2",
-    "desc: formal verification +1",
-    "desc: Xcelium +1"
-   ],
-   "categories": [
-    "Verification"
-   ],
-   "degree": [],
-   "season": "Summer 2027",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
-   "closed": null
-  },
-  {
    "key": "greenhouse:Lightmatter:5493962008",
    "source": "Lightmatter",
    "platform": "greenhouse",
@@ -713,7 +685,35 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
+   "closed": null
+  },
+  {
+   "key": "greenhouse:Lightmatter:5474684008",
+   "source": "Lightmatter",
+   "platform": "greenhouse",
+   "title": "Design Verification, Intern Summer 2027",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
+   "location": "Mountain View, CA",
+   "posted": "2026-11-24",
+   "employment_type": "",
+   "score": 22,
+   "reasons": [
+    "title: Design Verification +7",
+    "title: Verification +5",
+    "desc: SystemVerilog +3",
+    "desc: UVM +3",
+    "desc: HDL +2",
+    "desc: formal verification +1",
+    "desc: Xcelium +1"
+   ],
+   "categories": [
+    "Verification"
+   ],
+   "degree": [],
+   "season": "Summer 2027",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -750,7 +750,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -813,7 +813,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -929,7 +929,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1024,6 +1024,36 @@
    "closed": null
   },
   {
+   "key": "amazon:Amazon / Annapurna Labs:10626600",
+   "source": "Amazon / Annapurna Labs",
+   "platform": "amazon",
+   "title": "Application-Specific Integrated Circut (ASIC) Engineer Intern - Summer 2027, Project Leo",
+   "url": "https://www.amazon.jobs/en/jobs/10626600/application-specific-integrated-circut-asic-engineer-intern-summer-2027-project-leo",
+   "location": "Redmond, Washington, USA",
+   "posted": "2026-12-11",
+   "employment_type": "",
+   "score": 16,
+   "reasons": [
+    "title: ASIC +6",
+    "desc: Verilog +3",
+    "desc: system Verilog +3",
+    "desc: synthesis +1",
+    "desc: timing closure +1",
+    "desc: FPGA +1",
+    "desc: ASIC +1"
+   ],
+   "categories": [
+    "Design",
+    "FPGA",
+    "Physical design"
+   ],
+   "degree": [],
+   "season": "Summer 2027",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "closed": null
+  },
+  {
    "key": "greenhouse:Tenstorrent (university):5256691007",
    "source": "Tenstorrent (university)",
    "platform": "greenhouse",
@@ -1054,7 +1084,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1082,7 +1112,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1115,7 +1145,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1174,7 +1204,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1232,7 +1262,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1292,7 +1322,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1323,7 +1353,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1408,7 +1438,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1856,7 +1886,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-10",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
@@ -1930,6 +1960,34 @@
    "season": "Summer 2027",
    "first_seen": "2026-11-05",
    "last_seen": "2026-11-15",
+   "closed": null
+  },
+  {
+   "key": "ashby:Etched:953b6f2c-2c63-41d4-8d4b-0bffe36fb187",
+   "source": "Etched",
+   "platform": "ashby",
+   "title": "Datapath Architecture Intern",
+   "url": "https://jobs.ashbyhq.com/Etched/953b6f2c-2c63-41d4-8d4b-0bffe36fb187",
+   "location": "San Jose",
+   "posted": "2026-12-10",
+   "employment_type": "FullTime",
+   "score": 6,
+   "reasons": [
+    "title: Architecture +1",
+    "desc: RTL +3",
+    "desc: microarchitecture +1",
+    "desc: FPGA +1"
+   ],
+   "categories": [
+    "FPGA",
+    "Design"
+   ],
+   "degree": [
+    "PhD"
+   ],
+   "season": "Spring 2027",
+   "first_seen": "2026-12-11",
+   "last_seen": "2026-12-11",
    "closed": null
   },
   {
