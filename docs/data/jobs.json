@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T04:29:39+00:00",
+ "generated_at": "2026-12-12T04:19:26+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -18,10 +18,10 @@
    "name": "AMD",
    "platform": "jibe",
    "status": "ok",
-   "fetched": 14,
+   "fetched": 13,
    "matched": 0,
    "error": null,
-   "seconds": 0.8
+   "seconds": 0.6
   },
   {
    "name": "Analog Devices",
@@ -30,17 +30,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.7
   },
   {
    "name": "Astera Labs",
    "platform": "auto",
    "status": "ok",
-   "fetched": 179,
+   "fetched": 181,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/asteralabs",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Ayar Labs",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "name": "Broadcom",
@@ -58,7 +58,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.8
   },
   {
    "name": "Cadence",
@@ -67,7 +67,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 19.4
+   "seconds": 9.3
   },
   {
    "name": "Cerebras",
@@ -76,7 +76,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=true",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Cerebras (early talent)",
@@ -95,7 +95,7 @@
    "matched": 0,
    "error": null,
    "resolved": "ashby/d-matrix",
-   "seconds": 0.3
+   "seconds": 0.1
   },
   {
    "name": "Etched",
@@ -105,7 +105,7 @@
    "matched": 3,
    "error": null,
    "resolved": "ashby/etched",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Groq",
@@ -114,7 +114,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/groq, ashby/groq, lever/groq, greenhouse/groqinc, ashby/groqinc, lever/groqinc)",
-   "seconds": 0.7
+   "seconds": 0.6
   },
   {
    "name": "Intel",
@@ -123,17 +123,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.2
   },
   {
    "name": "Lightmatter",
    "platform": "auto",
    "status": "ok",
-   "fetched": 86,
+   "fetched": 85,
    "matched": 3,
    "error": null,
    "resolved": "greenhouse/lightmatter",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Marvell",
@@ -142,7 +142,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.2
   },
   {
    "name": "MatX",
@@ -152,7 +152,7 @@
    "matched": 0,
    "error": null,
    "resolved": "ashby/matx",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Micron",
@@ -161,7 +161,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.2
   },
   {
    "name": "Northrop Grumman",
@@ -170,7 +170,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 19.0
+   "seconds": 9.2
   },
   {
    "name": "NVIDIA",
@@ -179,7 +179,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 17.5
+   "seconds": 9.2
   },
   {
    "name": "Positron",
@@ -188,7 +188,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/positron, ashby/positron, lever/positron, greenhouse/positronai, ashby/positronai, lever/positronai)",
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "name": "RTX",
@@ -203,11 +203,11 @@
    "name": "SambaNova",
    "platform": "auto",
    "status": "ok",
-   "fetched": 98,
+   "fetched": 97,
    "matched": 4,
    "error": null,
    "resolved": "greenhouse/sambanovasystems",
-   "seconds": 0.3
+   "seconds": 0.2
   },
   {
    "name": "Samsung Semiconductor",
@@ -216,7 +216,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 10.6
+   "seconds": 10.4
   },
   {
    "name": "SiFive",
@@ -231,11 +231,11 @@
    "name": "Tenstorrent",
    "platform": "auto",
    "status": "ok",
-   "fetched": 142,
+   "fetched": 140,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/tenstorrent",
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Tenstorrent (university)",
@@ -244,7 +244,7 @@
    "fetched": 12,
    "matched": 4,
    "error": null,
-   "seconds": 0.2
+   "seconds": 0.1
   },
   {
    "name": "Untether AI",
@@ -253,7 +253,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/untether, ashby/untether, lever/untether, greenhouse/untetherai, ashby/untetherai, lever/untetherai)",
-   "seconds": 0.8
+   "seconds": 0.6
   }
  ],
  "manual": [
@@ -498,7 +498,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -535,7 +535,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -685,7 +685,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -713,7 +713,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -750,7 +750,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -813,7 +813,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -929,7 +929,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1050,7 +1050,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1084,7 +1084,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1112,7 +1112,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1145,7 +1145,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1204,7 +1204,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1262,7 +1262,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1322,7 +1322,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1353,7 +1353,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1438,7 +1438,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1886,7 +1886,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
   },
   {
@@ -1987,399 +1987,8 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-11",
+   "last_seen": "2026-12-12",
    "closed": null
-  },
-  {
-   "key": "jibe:AMD:91361",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Short Term 2027 Hardware Design Verification Engineering Intern/Co-Op",
-   "url": "https://careers.amd.com/careers-home/jobs/91361",
-   "location": "MARKHAM, Canada",
-   "posted": "2026-09-03",
-   "employment_type": "",
-   "score": 25,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: system Verilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "PhD",
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91362",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Short Term 2027 Hardware Design Verification Engineering Intern/Co-Op",
-   "url": "https://careers.amd.com/careers-home/jobs/91362",
-   "location": "VANCOUVER, Canada",
-   "posted": "2026-09-01",
-   "employment_type": "",
-   "score": 25,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: system Verilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "PhD",
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90379",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Summer 2027 Long Term Hardware Design Verification Engineering Intern/Co-Op",
-   "url": "https://careers.amd.com/careers-home/jobs/90379",
-   "location": "MARKHAM, Canada",
-   "posted": "2026-09-01",
-   "employment_type": "",
-   "score": 25,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: system Verilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "PhD",
-    "BS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90811",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Undergrad Hardware Design Verification Engineering Co-op/Intern",
-   "url": "https://careers.amd.com/careers-home/jobs/90811",
-   "location": "San Jose, California; Santa Clara, California",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 25,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: system Verilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90813",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Masters Hardware Design Verification Engineering Intern/Co-op",
-   "url": "https://careers.amd.com/careers-home/jobs/90813",
-   "location": "Austin, Texas; Boxborough, Massachusetts; Fishkill, New York; Fort Collins, Colorado; Longmont, Colorado; Rochester, New York; Secaucus, New Jersey",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 25,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: system Verilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90820",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Undergrad Hardware Design Verification Engineering Intern/Co-Op",
-   "url": "https://careers.amd.com/careers-home/jobs/90820",
-   "location": "Austin, Texas; Boxborough, Massachusetts; Fishkill, New York; Fort Collins, Colorado; Longmont, Colorado; Rochester, New York; Secaucus, New Jersey",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 25,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: system Verilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90810",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Masters Hardware Design Verification Engineering Co-op/Intern",
-   "url": "https://careers.amd.com/careers-home/jobs/90810",
-   "location": "San Jose, California; Santa Clara, California",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 25,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: system Verilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "workday:Marvell:2604506",
-   "source": "Marvell",
-   "platform": "workday",
-   "title": "Design Verification Intern, MS - Summer 2027",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Design-Verification-Intern--MS---Summer-2027_2604506-1",
-   "location": "Santa Clara, CA; Austin, TX; Westborough, MA; Boise, ID; Morrisville, NC",
-   "posted": "2026-09-04",
-   "employment_type": "",
-   "score": 23,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "desc: VHDL +3",
-    "desc: RTL +3",
-    "desc: UVM +3",
-    "desc: testbench +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "workday:Marvell:2604505",
-   "source": "Marvell",
-   "platform": "workday",
-   "title": "Design Verification Intern, BS - Summer 2027",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Design-Verification-Intern--BS---Summer-2027_2604505-1",
-   "location": "Santa Clara, CA; Austin, TX; Westborough, MA; Boise, ID; Morrisville, NC",
-   "posted": "2026-09-04",
-   "employment_type": "",
-   "score": 23,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "desc: VHDL +3",
-    "desc: RTL +3",
-    "desc: UVM +3",
-    "desc: testbench +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Verification",
-    "Design"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90367",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Summer 2027 Long Term Hardware Design Engineering Intern/Co-Op",
-   "url": "https://careers.amd.com/careers-home/jobs/90367",
-   "location": "MARKHAM, Canada",
-   "posted": "2026-09-01",
-   "employment_type": "",
-   "score": 20,
-   "reasons": [
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: VHDL +3",
-    "desc: RTL +3",
-    "desc: Synthesis +1",
-    "desc: Timing closure +1",
-    "desc: Static Timing +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design",
-    "Physical design"
-   ],
-   "degree": [
-    "PhD",
-    "BS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90372",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Summer 2027 Long Term Hardware Design Engineering Intern/Co-Op",
-   "url": "https://careers.amd.com/careers-home/jobs/90372",
-   "location": "VANCOUVER, Canada",
-   "posted": "2026-09-01",
-   "employment_type": "",
-   "score": 20,
-   "reasons": [
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: VHDL +3",
-    "desc: RTL +3",
-    "desc: Synthesis +1",
-    "desc: Timing closure +1",
-    "desc: Static Timing +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design",
-    "Physical design"
-   ],
-   "degree": [
-    "PhD",
-    "BS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91360",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Short Term 2027 Hardware Design Engineering Intern/Co-Op",
-   "url": "https://careers.amd.com/careers-home/jobs/91360",
-   "location": "MARKHAM, Canada",
-   "posted": "2026-09-01",
-   "employment_type": "",
-   "score": 20,
-   "reasons": [
-    "title: Hardware Design +5",
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: VHDL +3",
-    "desc: RTL +3",
-    "desc: Synthesis +1",
-    "desc: Timing closure +1",
-    "desc: Static Timing +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design",
-    "Physical design"
-   ],
-   "degree": [
-    "PhD",
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
   },
   {
    "key": "jibe:AMD:91207",
@@ -2412,236 +2021,6 @@
    "closed": "2026-11-12"
   },
   {
-   "key": "workday:Marvell:2604828",
-   "source": "Marvell",
-   "platform": "workday",
-   "title": "Digital IC Design Intern, MS - Summer 2027",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--MS---Summer-2027_2604828-1",
-   "location": "Santa Clara, CA; Irvine, CA; Austin, TX; Burlington, VT; Boise, ID; Hudson Valley, NY",
-   "posted": "2026-10-08",
-   "employment_type": "",
-   "score": 18,
-   "reasons": [
-    "title: Digital IC Design +7",
-    "title: Digital +1",
-    "desc: Verilog +3",
-    "desc: RTL +3",
-    "desc: synthesis +1",
-    "desc: static timing +1",
-    "desc: micro-architecture +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "workday:Marvell:2604827",
-   "source": "Marvell",
-   "platform": "workday",
-   "title": "Digital IC Design Intern, BS - Summer 2027",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Digital-IC-Design-Intern--BS---Summer-2027_2604827-1",
-   "location": "Santa Clara, CA; Irvine, CA; Austin, TX; Boise, ID; Hudson Valley, NY",
-   "posted": "2026-09-29",
-   "employment_type": "",
-   "score": 18,
-   "reasons": [
-    "title: Digital IC Design +7",
-    "title: Digital +1",
-    "desc: Verilog +3",
-    "desc: RTL +3",
-    "desc: synthesis +1",
-    "desc: static timing +1",
-    "desc: micro-architecture +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "workday:Marvell:2604518",
-   "source": "Marvell",
-   "platform": "workday",
-   "title": "Physical Design Engineer Intern, MS - Summer 2027",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Physical-Design-Engineer-Intern--MS---Summer-2027_2604518-1",
-   "location": "Santa Clara, CA; Austin, TX; Morrisville, NC; Rochester, MN; Burlington, VT; Westborough, MA; Boise, ID",
-   "posted": "2026-09-04",
-   "employment_type": "",
-   "score": 13,
-   "reasons": [
-    "title: Physical Design +6",
-    "desc: RTL +3",
-    "desc: synthesis +1",
-    "desc: timing closure +1",
-    "desc: static timing +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Physical design",
-    "Design"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "workday:Marvell:2604517",
-   "source": "Marvell",
-   "platform": "workday",
-   "title": "Physical Design Engineer Intern, BS - Summer 2027",
-   "url": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Physical-Design-Engineer-Intern--BS---Summer-2027_2604517-1",
-   "location": "Santa Clara, CA; Austin, TX; Morrisville, NC; Rochester, MN; Burlington, VT; Westborough, MA; Boise, ID",
-   "posted": "2026-09-04",
-   "employment_type": "",
-   "score": 13,
-   "reasons": [
-    "title: Physical Design +6",
-    "desc: RTL +3",
-    "desc: synthesis +1",
-    "desc: timing closure +1",
-    "desc: static timing +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Physical design",
-    "Design"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90894",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Undergrad Hardware Engineering intern/co-op",
-   "url": "https://careers.amd.com/careers-home/jobs/90894",
-   "location": "Santa Clara, California; San Jose, California",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 9,
-   "reasons": [
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: VHDL +3",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Hardware"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91178",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Masters Hardware Engineering intern/co-op",
-   "url": "https://careers.amd.com/careers-home/jobs/91178",
-   "location": "Santa Clara, California; San Jose, California",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 9,
-   "reasons": [
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: VHDL +3",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Hardware"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91173",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Undergrad Hardware Engineering intern/co-op",
-   "url": "https://careers.amd.com/careers-home/jobs/91173",
-   "location": "Austin, Texas; Boxborough, Massachusetts; Fort Collins, Colorado; Fishkill, New York; Longmont, Colorado; Rochester, New York",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 9,
-   "reasons": [
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: VHDL +3",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Hardware"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91182",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Masters Hardware Engineering intern/co-op",
-   "url": "https://careers.amd.com/careers-home/jobs/91182",
-   "location": "Austin, Texas; Boxborough, Massachusetts; Rochester, New York; Fishkill, New York; Longmont, Colorado; Fort Collins, Colorado",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 9,
-   "reasons": [
-    "title: Hardware +2",
-    "desc: Verilog +3",
-    "desc: VHDL +3",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Hardware"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
    "key": "workday:Micron:JR113469",
    "source": "Micron",
    "platform": "workday",
@@ -2664,159 +2043,6 @@
    "first_seen": "2026-11-03",
    "last_seen": "2026-11-11",
    "closed": "2026-11-13"
-  },
-  {
-   "key": "jibe:AMD:91239",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Summer 2027 Masters Field Applications Engineer Intern",
-   "url": "https://careers.amd.com/careers-home/jobs/91239",
-   "location": "San Jose, California",
-   "posted": "2026-08-20",
-   "employment_type": "",
-   "score": 8,
-   "reasons": [
-    "title: Applications Engineer -2",
-    "desc: Verilog +3",
-    "desc: System Verilog +3",
-    "desc: VHDL +3",
-    "desc: FPGA +1"
-   ],
-   "categories": [
-    "FPGA"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:90743",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Fall 2027 Masters Silicon Design Engineering Intern",
-   "url": "https://careers.amd.com/careers-home/jobs/90743",
-   "location": "Austin, Texas",
-   "posted": "2026-09-02",
-   "employment_type": "",
-   "score": 7,
-   "reasons": [
-    "title: Silicon Design +5",
-    "title: Silicon +2"
-   ],
-   "categories": [
-    "Design"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "Fall 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91471",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Masters ASIC Package Engineering Co-op/Intern",
-   "url": "https://careers.amd.com/careers-home/jobs/91471",
-   "location": "Austin, Texas; Boxborough, Massachusetts; Fishkill, New York; Fort Collins, Colorado; Longmont, Colorado; Secaucus, New Jersey",
-   "posted": "2026-08-25",
-   "employment_type": "",
-   "score": 7,
-   "reasons": [
-    "title: ASIC +6",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91463",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Undergrad ASIC Package Engineering Co-op/Intern",
-   "url": "https://careers.amd.com/careers-home/jobs/91463",
-   "location": "San Jose, California; Santa Clara, California",
-   "posted": "2026-08-25",
-   "employment_type": "",
-   "score": 7,
-   "reasons": [
-    "title: ASIC +6",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91466",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Undergrad ASIC Package Engineering Co-op/Intern",
-   "url": "https://careers.amd.com/careers-home/jobs/91466",
-   "location": "Austin, Texas; Boxborough, Massachusetts; Fishkill, New York; Fort Collins, Colorado; Longmont, Colorado; Secaucus, New Jersey",
-   "posted": "2026-08-25",
-   "employment_type": "",
-   "score": 7,
-   "reasons": [
-    "title: ASIC +6",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design"
-   ],
-   "degree": [
-    "BS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
-  },
-  {
-   "key": "jibe:AMD:91469",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "2027 Masters ASIC Package Engineering Co-op/Intern",
-   "url": "https://careers.amd.com/careers-home/jobs/91469",
-   "location": "Santa Clara, California; San Jose, California",
-   "posted": "2026-08-25",
-   "employment_type": "",
-   "score": 7,
-   "reasons": [
-    "title: ASIC +6",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design"
-   ],
-   "degree": [
-    "MS"
-   ],
-   "season": "",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-10",
-   "closed": "2026-11-11"
   }
  ]
 }
