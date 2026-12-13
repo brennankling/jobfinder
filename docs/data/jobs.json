@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T04:19:26+00:00",
+ "generated_at": "2026-12-13T03:00:37+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -12,7 +12,7 @@
    "fetched": 10,
    "matched": 4,
    "error": null,
-   "seconds": 2.0
+   "seconds": 1.5
   },
   {
    "name": "AMD",
@@ -21,7 +21,7 @@
    "fetched": 13,
    "matched": 0,
    "error": null,
-   "seconds": 0.6
+   "seconds": 0.8
   },
   {
    "name": "Analog Devices",
@@ -30,7 +30,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.7
+   "seconds": 10.5
   },
   {
    "name": "Astera Labs",
@@ -40,7 +40,7 @@
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/asteralabs",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Ayar Labs",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 0.6
+   "seconds": 0.9
   },
   {
    "name": "Broadcom",
@@ -58,7 +58,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.8
+   "seconds": 10.1
   },
   {
    "name": "Cadence",
@@ -67,7 +67,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.2
   },
   {
    "name": "Cerebras",
@@ -76,7 +76,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=true",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Cerebras (early talent)",
@@ -95,7 +95,7 @@
    "matched": 0,
    "error": null,
    "resolved": "ashby/d-matrix",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Etched",
@@ -105,7 +105,7 @@
    "matched": 3,
    "error": null,
    "resolved": "ashby/etched",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Groq",
@@ -114,7 +114,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/groq, ashby/groq, lever/groq, greenhouse/groqinc, ashby/groqinc, lever/groqinc)",
-   "seconds": 0.6
+   "seconds": 0.7
   },
   {
    "name": "Intel",
@@ -123,17 +123,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 10.2
   },
   {
    "name": "Lightmatter",
    "platform": "auto",
    "status": "ok",
-   "fetched": 85,
+   "fetched": 86,
    "matched": 3,
    "error": null,
    "resolved": "greenhouse/lightmatter",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Marvell",
@@ -142,7 +142,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 10.3
   },
   {
    "name": "MatX",
@@ -152,7 +152,7 @@
    "matched": 0,
    "error": null,
    "resolved": "ashby/matx",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "name": "Micron",
@@ -161,7 +161,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 10.0
   },
   {
    "name": "Northrop Grumman",
@@ -170,7 +170,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 9.3
   },
   {
    "name": "NVIDIA",
@@ -179,7 +179,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 13.4
   },
   {
    "name": "Positron",
@@ -188,7 +188,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/positron, ashby/positron, lever/positron, greenhouse/positronai, ashby/positronai, lever/positronai)",
-   "seconds": 0.5
+   "seconds": 1.0
   },
   {
    "name": "RTX",
@@ -216,7 +216,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 10.4
+   "seconds": 11.7
   },
   {
    "name": "SiFive",
@@ -235,7 +235,7 @@
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/tenstorrent",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Tenstorrent (university)",
@@ -498,7 +498,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -535,7 +535,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -685,7 +685,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -713,7 +713,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -750,7 +750,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -813,7 +813,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -929,7 +929,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1050,7 +1050,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1084,7 +1084,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1112,7 +1112,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1145,7 +1145,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1204,7 +1204,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1262,7 +1262,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1322,7 +1322,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1353,7 +1353,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1438,7 +1438,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1886,7 +1886,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
   },
   {
@@ -1987,38 +1987,8 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-12",
+   "last_seen": "2026-12-13",
    "closed": null
-  },
-  {
-   "key": "jibe:AMD:91207",
-   "source": "AMD",
-   "platform": "jibe",
-   "title": "Summer 2027 Long Term ASIC Verification Engineering Intern/ Co-Op",
-   "url": "https://careers.amd.com/careers-home/jobs/91207",
-   "location": "OTTAWA, Canada",
-   "posted": "2026-09-02",
-   "employment_type": "",
-   "score": 19,
-   "reasons": [
-    "title: ASIC +6",
-    "title: Verification +5",
-    "desc: SystemVerilog +3",
-    "desc: UVM +3",
-    "desc: testbench +1",
-    "desc: ASIC +1"
-   ],
-   "categories": [
-    "Design",
-    "Verification"
-   ],
-   "degree": [
-    "PhD"
-   ],
-   "season": "Summer 2027",
-   "first_seen": "2026-10-19",
-   "last_seen": "2026-11-11",
-   "closed": "2026-11-12"
   },
   {
    "key": "workday:Micron:JR113469",
