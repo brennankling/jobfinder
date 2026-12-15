@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T02:31:34+00:00",
+ "generated_at": "2026-12-15T08:45:16+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -9,10 +9,10 @@
    "name": "Amazon / Annapurna Labs",
    "platform": "amazon",
    "status": "ok",
-   "fetched": 10,
+   "fetched": 11,
    "matched": 4,
    "error": null,
-   "seconds": 11.1
+   "seconds": 1.2
   },
   {
    "name": "AMD",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 0.6
+   "seconds": 0.5
   },
   {
    "name": "Broadcom",
@@ -67,7 +67,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.1
+   "seconds": 9.2
   },
   {
    "name": "Cerebras",
@@ -114,7 +114,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/groq, ashby/groq, lever/groq, greenhouse/groqinc, ashby/groqinc, lever/groqinc)",
-   "seconds": 0.5
+   "seconds": 0.7
   },
   {
    "name": "Intel",
@@ -152,7 +152,7 @@
    "matched": 0,
    "error": null,
    "resolved": "ashby/matx",
-   "seconds": 0.1
+   "seconds": 0.3
   },
   {
    "name": "Micron",
@@ -161,7 +161,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.2
+   "seconds": 15.2
   },
   {
    "name": "Northrop Grumman",
@@ -203,7 +203,7 @@
    "name": "SambaNova",
    "platform": "auto",
    "status": "ok",
-   "fetched": 96,
+   "fetched": 97,
    "matched": 4,
    "error": null,
    "resolved": "greenhouse/sambanovasystems",
@@ -216,7 +216,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 11.1
+   "seconds": 11.3
   },
   {
    "name": "SiFive",
@@ -225,13 +225,13 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/sifive, ashby/sifive, lever/sifive)",
-   "seconds": 0.4
+   "seconds": 0.8
   },
   {
    "name": "Tenstorrent",
    "platform": "auto",
    "status": "ok",
-   "fetched": 140,
+   "fetched": 138,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/tenstorrent",
@@ -253,7 +253,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/untether, ashby/untether, lever/untether, greenhouse/untetherai, ashby/untetherai, lever/untetherai)",
-   "seconds": 1.7
+   "seconds": 0.4
   }
  ],
  "manual": [
@@ -498,7 +498,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -535,7 +535,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -685,7 +685,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -713,7 +713,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -750,7 +750,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -813,7 +813,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -929,7 +929,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1050,7 +1050,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1084,7 +1084,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1112,7 +1112,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1145,7 +1145,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1204,7 +1204,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1262,7 +1262,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1322,7 +1322,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1353,7 +1353,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1438,7 +1438,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1886,7 +1886,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   },
   {
@@ -1987,7 +1987,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "closed": null
   }
  ]
