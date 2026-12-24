@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-23T18:02:21+00:00",
+ "generated_at": "2026-12-24T17:54:08+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -12,7 +12,7 @@
    "fetched": 10,
    "matched": 4,
    "error": null,
-   "seconds": 1.3
+   "seconds": 1.6
   },
   {
    "name": "AMD",
@@ -21,7 +21,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: ConnectTimeout",
-   "seconds": 309.3
+   "seconds": 309.7
   },
   {
    "name": "Analog Devices",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 0.5
+   "seconds": 0.9
   },
   {
    "name": "Broadcom",
@@ -76,7 +76,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "HTTP 404 from https://boards-api.greenhouse.io/v1/boards/cerebrassystems/jobs?content=true",
-   "seconds": 0.0
+   "seconds": 0.1
   },
   {
    "name": "Cerebras (early talent)",
@@ -101,7 +101,7 @@
    "name": "Etched",
    "platform": "auto",
    "status": "ok",
-   "fetched": 128,
+   "fetched": 129,
    "matched": 3,
    "error": null,
    "resolved": "ashby/etched",
@@ -114,7 +114,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/groq, ashby/groq, lever/groq, greenhouse/groqinc, ashby/groqinc, lever/groqinc)",
-   "seconds": 2.1
+   "seconds": 0.6
   },
   {
    "name": "Intel",
@@ -129,7 +129,7 @@
    "name": "Lightmatter",
    "platform": "auto",
    "status": "ok",
-   "fetched": 80,
+   "fetched": 78,
    "matched": 3,
    "error": null,
    "resolved": "greenhouse/lightmatter",
@@ -148,7 +148,7 @@
    "name": "MatX",
    "platform": "auto",
    "status": "ok",
-   "fetched": 55,
+   "fetched": 54,
    "matched": 0,
    "error": null,
    "resolved": "ashby/matx",
@@ -161,7 +161,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 12.5
+   "seconds": 9.2
   },
   {
    "name": "Northrop Grumman",
@@ -170,7 +170,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.2
   },
   {
    "name": "NVIDIA",
@@ -179,7 +179,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 14.3
+   "seconds": 9.2
   },
   {
    "name": "Positron",
@@ -188,7 +188,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/positron, ashby/positron, lever/positron, greenhouse/positronai, ashby/positronai, lever/positronai)",
-   "seconds": 1.2
+   "seconds": 5.0
   },
   {
    "name": "RTX",
@@ -197,7 +197,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 13.3
+   "seconds": 9.3
   },
   {
    "name": "SambaNova",
@@ -207,7 +207,7 @@
    "matched": 4,
    "error": null,
    "resolved": "greenhouse/sambanovasystems",
-   "seconds": 0.1
+   "seconds": 0.2
   },
   {
    "name": "Samsung Semiconductor",
@@ -216,7 +216,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 10.3
+   "seconds": 10.4
   },
   {
    "name": "SiFive",
@@ -254,7 +254,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/untether, ashby/untether, lever/untether, greenhouse/untetherai, ashby/untetherai, lever/untetherai)",
-   "seconds": 0.6
+   "seconds": 0.5
   }
  ],
  "manual": [
@@ -499,7 +499,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -536,7 +536,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -686,7 +686,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -714,7 +714,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -751,7 +751,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -814,7 +814,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -930,7 +930,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1051,7 +1051,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1085,7 +1085,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1113,7 +1113,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1146,7 +1146,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1205,7 +1205,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1263,7 +1263,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1323,7 +1323,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1354,7 +1354,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1439,7 +1439,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1887,7 +1887,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   },
   {
@@ -1988,7 +1988,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "closed": null
   }
  ]
