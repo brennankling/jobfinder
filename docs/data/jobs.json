@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-29T19:00:57+00:00",
+ "generated_at": "2026-12-30T23:00:53+00:00",
  "settings": {
   "min_score": 6,
   "interns_only": true
@@ -12,7 +12,7 @@
    "fetched": 10,
    "matched": 4,
    "error": null,
-   "seconds": 1.7
+   "seconds": 1.3
   },
   {
    "name": "AMD",
@@ -21,7 +21,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: ConnectTimeout",
-   "seconds": 309.5
+   "seconds": 309.6
   },
   {
    "name": "Analog Devices",
@@ -30,13 +30,13 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 10.1
   },
   {
    "name": "Astera Labs",
    "platform": "auto",
    "status": "ok",
-   "fetched": 176,
+   "fetched": 177,
    "matched": 0,
    "error": null,
    "resolved": "greenhouse/asteralabs",
@@ -49,7 +49,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/ayarlabs, ashby/ayarlabs, lever/ayarlabs, greenhouse/ayar-labs, ashby/ayar-labs, lever/ayar-labs)",
-   "seconds": 1.4
+   "seconds": 0.7
   },
   {
    "name": "Broadcom",
@@ -58,7 +58,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.6
   },
   {
    "name": "Cadence",
@@ -67,7 +67,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 15.8
+   "seconds": 9.5
   },
   {
    "name": "Cerebras",
@@ -105,7 +105,7 @@
    "matched": 3,
    "error": null,
    "resolved": "ashby/etched",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Groq",
@@ -123,13 +123,13 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 10.2
   },
   {
    "name": "Lightmatter",
    "platform": "auto",
    "status": "ok",
-   "fetched": 78,
+   "fetched": 77,
    "matched": 3,
    "error": null,
    "resolved": "greenhouse/lightmatter",
@@ -161,7 +161,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 10.2
+   "seconds": 9.8
   },
   {
    "name": "Northrop Grumman",
@@ -170,7 +170,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.4
+   "seconds": 9.3
   },
   {
    "name": "NVIDIA",
@@ -188,7 +188,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/positron, ashby/positron, lever/positron, greenhouse/positronai, ashby/positronai, lever/positronai)",
-   "seconds": 4.6
+   "seconds": 1.5
   },
   {
    "name": "RTX",
@@ -197,17 +197,17 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 9.3
+   "seconds": 9.4
   },
   {
    "name": "SambaNova",
    "platform": "auto",
    "status": "ok",
-   "fetched": 98,
+   "fetched": 97,
    "matched": 4,
    "error": null,
    "resolved": "greenhouse/sambanovasystems",
-   "seconds": 0.2
+   "seconds": 0.3
   },
   {
    "name": "Samsung Semiconductor",
@@ -216,7 +216,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "request failed: RetryError",
-   "seconds": 11.2
+   "seconds": 10.9
   },
   {
    "name": "SiFive",
@@ -254,7 +254,7 @@
    "fetched": 0,
    "matched": 0,
    "error": "no board found (tried greenhouse/untether, ashby/untether, lever/untether, greenhouse/untetherai, ashby/untetherai, lever/untetherai)",
-   "seconds": 0.6
+   "seconds": 2.1
   }
  ],
  "manual": [
@@ -499,7 +499,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -536,7 +536,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -662,34 +662,6 @@
    "closed": null
   },
   {
-   "key": "greenhouse:Lightmatter:5474684008",
-   "source": "Lightmatter",
-   "platform": "greenhouse",
-   "title": "Design Verification, Intern Summer 2027",
-   "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
-   "location": "Mountain View, CA",
-   "posted": "2026-11-24",
-   "employment_type": "",
-   "score": 22,
-   "reasons": [
-    "title: Design Verification +7",
-    "title: Verification +5",
-    "desc: SystemVerilog +3",
-    "desc: UVM +3",
-    "desc: HDL +2",
-    "desc: formal verification +1",
-    "desc: Xcelium +1"
-   ],
-   "categories": [
-    "Verification"
-   ],
-   "degree": [],
-   "season": "Summer 2027",
-   "first_seen": "2026-11-25",
-   "last_seen": "2026-12-29",
-   "closed": null
-  },
-  {
    "key": "greenhouse:Lightmatter:5493962008",
    "source": "Lightmatter",
    "platform": "greenhouse",
@@ -714,7 +686,35 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "closed": null
+  },
+  {
+   "key": "greenhouse:Lightmatter:5474684008",
+   "source": "Lightmatter",
+   "platform": "greenhouse",
+   "title": "Design Verification, Intern Summer 2027",
+   "url": "https://boards.greenhouse.io/lightmatter/jobs/5474684008?gh_jid=5474684008",
+   "location": "Mountain View, CA",
+   "posted": "2026-11-24",
+   "employment_type": "",
+   "score": 22,
+   "reasons": [
+    "title: Design Verification +7",
+    "title: Verification +5",
+    "desc: SystemVerilog +3",
+    "desc: UVM +3",
+    "desc: HDL +2",
+    "desc: formal verification +1",
+    "desc: Xcelium +1"
+   ],
+   "categories": [
+    "Verification"
+   ],
+   "degree": [],
+   "season": "Summer 2027",
+   "first_seen": "2026-11-25",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -751,7 +751,7 @@
    ],
    "season": "",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -814,7 +814,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -930,7 +930,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1051,7 +1051,7 @@
    "degree": [],
    "season": "Summer 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1085,7 +1085,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1113,7 +1113,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1146,7 +1146,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1205,7 +1205,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1263,7 +1263,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1323,7 +1323,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1354,7 +1354,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-25",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1439,7 +1439,7 @@
    ],
    "season": "",
    "first_seen": "2026-10-19",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1887,7 +1887,7 @@
    ],
    "season": "Summer 2027",
    "first_seen": "2026-11-13",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   },
   {
@@ -1988,7 +1988,7 @@
    ],
    "season": "Spring 2027",
    "first_seen": "2026-12-11",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "closed": null
   }
  ]
